@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>GLAD | Moda em Barretos</title>
+<meta name="description" content="GLAD, loja de roupa no Centro de Barretos. Veja as peças e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--preto:#111214;--chap:#cfd0d2;--azul:#a9c4da;--azulc:#e3edf5;--azule:#1f3a55;--amar:#f2c230;--off:#f6f7f8;--m:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Hind,system-ui,sans-serif;background:var(--off);color:var(--preto)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.logo{font-family:'Krona One',sans-serif;font-weight:400;line-height:1.08;letter-spacing:-.01em}
+.w{padding:0 var(--m);max-width:1240px;margin:0 auto}
+.btn{display:inline-block;background:var(--amar);color:var(--preto);font-weight:700;padding:15px 26px;border-radius:4px;text-decoration:none;font-size:16px}
+.btn.mini{padding:11px 18px;font-size:15px}
+.btn.alt{background:transparent;color:#fff;border:1.5px solid #fff}
+.rail{height:14px;background:var(--preto);position:relative}
+.rail::after{content:"";position:absolute;left:0;right:0;top:14px;height:6px;background:repeating-linear-gradient(90deg,transparent 0 38px,var(--preto) 38px 40px);opacity:.0}
+/* topo */
+.top{background:var(--preto);color:#fff;display:flex;flex-direction:column}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:16px var(--m);order:0}
+.logo{font-size:24px;color:#fff;letter-spacing:.06em}
+.bar a.tel{color:#fff;text-decoration:none;font-size:15px;border-bottom:1px solid var(--amar);padding-bottom:2px}
+.heroimg{order:1;position:relative;overflow:hidden;aspect-ratio:4/3}
+.heroimg img{width:100%;height:100%;object-fit:cover}
+.heroimg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:var(--amar)}
+.ht{order:2;padding:34px var(--m) 46px}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--amar);margin-bottom:14px;font-weight:600}
+.ht h1{font-size:clamp(30px,8.4vw,60px);margin-bottom:18px}
+.ht p{color:#d6d8dc;max-width:46ch;margin-bottom:26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:900px){
+ .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-rows:auto 1fr;min-height:min(800px,100vh)}
+ .bar{grid-column:1/3}
+ .ht{grid-column:1;grid-row:2;align-self:center;padding:20px var(--m) 60px}
+ .heroimg{grid-column:2;grid-row:2;aspect-ratio:auto}
+}
+/* faixa */
+.faixa{background:var(--amar);padding:20px var(--m);display:flex;gap:14px 34px;flex-wrap:wrap;align-items:baseline;justify-content:center;text-align:center}
+.faixa b{font-family:'Krona One';font-size:34px;font-weight:400}
+.faixa span{font-weight:600}
+/* secoes */
+section{padding:76px 0}
+.sec h2{font-size:clamp(26px,6.6vw,44px);margin-bottom:12px}
+.sub{max-width:52ch;margin-bottom:38px;color:#3a3d42}
+.vit{background:var(--azulc);padding-top:0}
+.vit .railtop{height:16px;background:var(--preto);margin-bottom:64px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:46px 24px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .card:last-child:nth-child(odd){grid-column:1/-1}}
+@media(min-width:640px){.grid .card:last-child:nth-child(odd) .pic{aspect-ratio:16/8}}
+.card{position:relative;background:#fff;border-radius:4px;padding-top:6px;box-shadow:0 2px 0 var(--preto)}
+.gancho{position:absolute;left:50%;top:-34px;width:44px;height:34px;transform:translateX(-50%);border:3px solid var(--preto);border-bottom:0;border-radius:22px 22px 0 0;clip-path:inset(0 0 12px 0);height:42px}
+.card .pic{margin:6px;aspect-ratio:4/5;overflow:hidden;background:var(--chap)}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:16px 20px 24px}
+.num{font-family:'Krona One';font-size:13px;background:var(--preto);color:var(--amar);padding:4px 9px;border-radius:2px}
+.cb h3{font-size:21px;margin:12px 0 8px}
+.cb p{color:#3a3d42;margin-bottom:18px;font-size:16px}
+/* loja */
+.loja{background:var(--preto);color:#fff}
+.loja .kick{color:var(--amar)}
+.loja h2{font-size:clamp(24px,6vw,40px)}
+.frase{font-family:'Krona One';font-size:clamp(22px,5.6vw,40px);line-height:1.25;max-width:22ch;margin:0 0 46px;color:#fff}
+.lj{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+@media(min-width:800px){.lj{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+.lj .pic{overflow:hidden}
+.lj img{width:100%;height:100%;object-fit:cover}
+.lj .a .pic{aspect-ratio:16/9;background:#000}
+.lj .a img{object-fit:contain}
+.lj .b .pic{aspect-ratio:16/9}
+.lj p.t{margin-top:14px;color:#c9ccd1;font-size:16px}
+.lj .col{display:grid;gap:22px;align-content:start}
+/* galeria */
+.gal{background:var(--chap)}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g .pic{height:100%;overflow:hidden}
+.g img{width:100%;height:100%;object-fit:cover}
+.g:last-child{grid-column:1/-1;aspect-ratio:3/2}.g.tall{aspect-ratio:3/4}.g.wide{aspect-ratio:3/2;grid-column:1/-1}.g.sq{aspect-ratio:1}
+@media(min-width:800px){.gg{grid-template-columns:repeat(3,minmax(0,1fr))}.g.wide{grid-column:span 2}.g:last-child{grid-column:auto;aspect-ratio:1}}
+/* depoimentos */
+.dep{background:var(--azule);color:#fff}
+.dep .kick{color:var(--amar)}
+.rv{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+@media(min-width:900px){.rv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rev{background:#16293d;border-left:5px solid var(--amar);padding:26px 24px}
+.st{color:var(--amar);letter-spacing:.2em;margin-bottom:12px;font-size:18px}
+.rev blockquote{font-size:16.5px;color:#f1f4f7;margin-bottom:16px}
+.rev figcaption{font-weight:700}.rev figcaption span{font-weight:400;color:#b7c5d3}
+/* pedido */
+.ped{background:var(--azul)}
+.ped form{background:#fff;padding:28px 24px;border-radius:4px;box-shadow:0 3px 0 var(--preto);max-width:720px}
+.ped legend{font-family:'Krona One';font-size:19px;margin-bottom:16px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}
+.ped fieldset label{display:block;border:1.5px solid #b9c3cc;padding:13px 16px;border-radius:4px;cursor:pointer}
+.ped fieldset label input{margin-right:10px;accent-color:var(--preto)}
+.ped label:has(input[type=checkbox]:checked){background:var(--preto);color:#fff;border-color:var(--preto)}
+.ped label:has(:focus-visible){outline:3px solid var(--amar);outline-offset:2px}
+.ped form>label{font-weight:600;display:block;margin-bottom:6px}
+.ped input[type=text]{width:100%;padding:13px 14px;border:1.5px solid #b9c3cc;border-radius:4px;font:inherit;margin-bottom:18px}
+.ped [data-msg]{background:var(--azulc);padding:14px 16px;border-radius:4px;margin-bottom:18px;font-size:15.5px}
+/* duvidas */
+.duv{background:var(--off)}
+details{border-top:2px solid var(--preto);padding:20px 0;max-width:780px}
+details:last-of-type{border-bottom:2px solid var(--preto)}
+summary{font-family:'Krona One';font-size:16px;cursor:pointer;list-style:none;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-size:22px;margin-left:12px}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:#3a3d42}
+/* onde */
+.onde{background:var(--preto);color:#fff;padding-bottom:calc(76px + 80px)}
+.on{display:grid;grid-template-columns:minmax(0,1fr);gap:38px}
+@media(min-width:800px){.on{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.onde h2{font-size:clamp(24px,6vw,38px);margin-bottom:22px}
+.onde ul{list-style:none;padding:0}
+.onde li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #3a3d42}
+.onde li b{color:var(--amar);font-weight:600}
+.onde address{font-style:normal;font-size:19px;margin-bottom:22px;color:#e6e8eb}
+.onde a.l{color:var(--amar)}
+footer{background:#000;color:#9a9ea5;padding:22px var(--m) 100px;font-size:14px;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .35s;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{left:auto;width:260px}}
+</style></head><body>
+<header class="top">
+ <div class="bar"><span class="logo">GLAD</span><a class="tel" href="tel:+5517992005720">(17) 99200-5720</a></div>
+ <div class="heroimg"><img src="img/fachada.jpg" alt="Fachada da GLAD na esquina da Av. 25, Barretos" fetchpriority="high"></div>
+ <div class="ht" data-cta-topo>
+  <p class="kick" data-abre="0">Loja de roupa · Centro de Barretos</p>
+  <h1 data-abre="1">Moda na esquina da Av. 25</h1>
+  <p data-abre="2">Camisetas, looks de arara, calçados e acessórios numa loja de pé-direito alto, atendimento de quem conhece o seu estilo.</p>
+  <div class="btns" data-abre="3"><a data-btn class="btn" href="https://wa.me/5517992005720?text=Oi%2C%20GLAD%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn alt" href="#vitrine">Ver as peças</a></div>
+ </div>
+</header>
+<div class="faixa"><b>4,8</b><span>nota no Google · 120 avaliações</span></div>
+<section class="sec vit" id="vitrine"><div class="railtop"></div><div class="w">
+ <h2>Na arara hoje</h2><p class="sub">Cada cabide leva a um pedido: toque e a conversa abre no WhatsApp com a mensagem pronta.</p>
+ <div class="grid"><article class="card" data-entra="sobe"><div class="gancho" aria-hidden="true"></div><div class="pic"><img src="img/c-camisas-cores.jpg" alt="Camisetas" loading="lazy"></div><div class="cb"><span class="num">01</span><h3>Camisetas</h3><p>Lisas e estampadas em fileira de cabides: branco, cinza, verde-água, azul-marinho, mostarda.</p><a data-btn class="btn mini" href="https://wa.me/5517992005720?text=Oi%2C%20GLAD%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20pe%C3%A7as%3A%20Camisetas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="gancho" aria-hidden="true"></div><div class="pic"><img src="img/c-arara.jpg" alt="Looks da arara" loading="lazy"></div><div class="cb"><span class="num">02</span><h3>Looks da arara</h3><p>Blusa rosa, camisa clara e jeans pendurados juntos, prontos para montar o look.</p><a data-btn class="btn mini" href="https://wa.me/5517992005720?text=Oi%2C%20GLAD%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20pe%C3%A7as%3A%20Looks%20da%20arara.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="gancho" aria-hidden="true"></div><div class="pic"><img src="img/c-sapatos.jpg" alt="Calçados" loading="lazy"></div><div class="cb"><span class="num">03</span><h3>Calçados</h3><p>Tênis e sandálias numa prateleira de metal, à vista de quem entra.</p><a data-btn class="btn mini" href="https://wa.me/5517992005720?text=Oi%2C%20GLAD%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20pe%C3%A7as%3A%20Cal%C3%A7ados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="gancho" aria-hidden="true"></div><div class="pic"><img src="img/c-prateleira.jpg" alt="Bonés e acessórios" loading="lazy"></div><div class="cb"><span class="num">04</span><h3>Bonés e acessórios</h3><p>Boné, vasinho e caixas na prateleira de vidro e ferro, em cima da arara.</p><a data-btn class="btn mini" href="https://wa.me/5517992005720?text=Oi%2C%20GLAD%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20pe%C3%A7as%3A%20Bon%C3%A9s%20e%20acess%C3%B3rios.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="gancho" aria-hidden="true"></div><div class="pic"><img src="img/c-vitrine.jpg" alt="Vitrine" loading="lazy"></div><div class="cb"><span class="num">05</span><h3>Vitrine</h3><p>Manequins vestidos na esquina da Av. 25: o que está na vitrine você encontra lá dentro.</p><a data-btn class="btn mini" href="https://wa.me/5517992005720?text=Oi%2C%20GLAD%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20pe%C3%A7as%3A%20Vitrine.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="sec loja"><div class="w">
+ <p class="kick">A loja</p>
+ <p class="frase" data-palavras>Um espaço claro, organizado, onde dá para escolher com calma.</p>
+ <div class="lj">
+  <div class="a" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão da GLAD visto por dentro" loading="lazy"></div><p class="t">O salão por dentro: balcão no centro, araras e prateleiras pelas laterais.</p></div>
+  <div class="col"><div class="b" data-entra="foto"><div class="pic"><img src="img/provador.jpg" alt="Provadores da GLAD" loading="lazy"></div><p class="t">Provadores com cortina e iluminação de ripas.</p></div></div>
+ </div></div></section>
+<section class="sec gal"><div class="w"><h2>Por dentro e por fora</h2><p class="sub">A esquina, as araras e as prateleiras da GLAD.</p><div class="gg"><div class="g tall" data-entra="foto"><div class="pic"><img src="img/camisas.jpg" alt="Parede de camisetas" loading="lazy"></div></div><div class="g tall" data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Arara e prateleiras" loading="lazy"></div></div><div class="g wide" data-entra="foto"><div class="pic"><img src="img/provador.jpg" alt="Provadores" loading="lazy"></div></div><div class="g wide" data-entra="foto"><div class="pic"><img src="img/fachada2.jpg" alt="Esquina da Av. 25" loading="lazy"></div></div><div class="g sq" data-entra="foto"><div class="pic"><img src="img/g1.jpg" alt="Peças da GLAD" loading="lazy"></div></div><div class="g sq" data-entra="foto"><div class="pic"><img src="img/g2.jpg" alt="Peças da GLAD" loading="lazy"></div></div><div class="g sq" data-entra="foto"><div class="pic"><img src="img/g3.jpg" alt="Peças da GLAD" loading="lazy"></div></div></div></div></section>
+<section class="sec dep"><div class="w"><p class="kick">No Google</p><h2>Quem deu 5 estrelas</h2><p class="sub" style="color:#c7d3de">Palavras das clientes, do jeito que elas escreveram.</p><div class="rv"><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Uma loja maravilhosa, com roupas lindas, peças inclusivas e opções que atendem tanto ao público feminino quanto ao masculino. A loja tem uma ótima estrutura, é organizada e proporciona uma excelente experiência de compra. Quero deixar um elogio especial à vendedora Júlia, que me atende há anos com muito carinho, atenção e dedicação. É sempre muito atenciosa, prestativa e disposta a ajudar, fazendo toda a diferença no atendimento. É muito bom ser recebida por alguém que já conhece nosso estilo e nos atende com tanto cuidado e simpatia! Parabéns à loja pela qualidade, pela inclusão e, principalmente, por valorizar profissionais que fazem a diferença. Super recomendo! ❤️</blockquote><figcaption>Ana Paula A. <span>no Google</span></figcaption></figure><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Fui na loja pela primeira vez e fui atendida pela vendedora Julia, muito gentil e simpática, me tratou muito bem e me ajudou muito na escolha do meu look, com certeza irei voltar! A loja virou uma das minhas favoritas 🥰🥰🥰🥰💖</blockquote><figcaption>Julia M. <span>no Google</span></figcaption></figure><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>A Denise está de parabéns por manter uma loja linda, com peças maravilhosas, cheias de estilo e sempre dentro das tendências da moda. E o atendimento faz toda a diferença: todas as funcionárias são extremamente educadas e atenciosas. Um carinho especial para a Joyce, que é uma vendedora incrível! Ela conhece o meu gosto, entende exatamente o meu estilo e sempre escolhe peças perfeitas para mim. Super recomendo a GLAD para quem busca moda, qualidade e um atendimento excepcional!</blockquote><figcaption>Ana Paula G. <span>no Google</span></figcaption></figure><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Quero deixar aqui meu elogio para a loja! O atendimento é sempre impecável, as roupas são exclusivas, de muito bom gosto e qualidade. Um agradecimento especial para a vendedora Júlia, que há anos me atende com tanta atenção, carinho e paciência, me auxiliando sempre nas melhores escolhas. Já virou minha consultora de estilo! Super recomendo!</blockquote><figcaption>Aline T. <span>no Google</span></figcaption></figure><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Moro em outra cidade e adorei minha primeira experiência na loja! A vendedora Júlia me atendeu inicialmente pelo WhatsApp e foi super atenciosa, querida e educada. Fui buscar meu pedido pessoalmente e foi muito agradável. A loja é linda e o atendimento impecável! Com certeza voltarei para fazer mais compras. 💖</blockquote><figcaption>Samara B. <span>no Google</span></figcaption></figure></div></div></section>
+<section class="sec ped" id="pedido"><div class="w"><h2>Monte o seu pedido</h2><p class="sub">Marque o que te interessa. A mensagem fica pronta para enviar.</p>
+ <form data-pedido="5517992005720" data-oi="Oi, GLAD! Vim pelo site e quero" data-verbo="saber das peças:" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que você procura?</legend><label><input type="checkbox" value="Camisetas" checked>Camisetas</label><label><input type="checkbox" value="Looks da arara">Looks da arara</label><label><input type="checkbox" value="Calçados">Calçados</label><label><input type="checkbox" value="Bonés e acessórios">Bonés e acessórios</label><label><input type="checkbox" value="Peças da vitrine">Peças da vitrine</label></fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Tamanho, cor, para quando">
+  <p data-msg aria-live="polite">Oi, GLAD! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5517992005720" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></div></section>
+<section class="sec duv"><div class="w"><h2>Dúvidas</h2><p class="sub">O que mais perguntam antes de ir à loja.</p><details><summary>Como faço meu pedido?</summary><p>Escolha as peças em “Monte o seu pedido”, toque em enviar e a conversa abre no WhatsApp da GLAD com a mensagem pronta.</p></details><details><summary>Quanto custam as peças?</summary><p>Os valores a loja passa na conversa, de acordo com a peça que você escolher.</p></details><details><summary>Onde fica a loja?</summary><p>Av. 25, 853, Centro, Barretos-SP, na esquina, com a fachada cinza e o letreiro GLAD.</p></details><details><summary>Qual o horário?</summary><p>De segunda a sexta, das 9h às 18h; sábado, das 9h às 14h. Domingo fechado.</p></details><details><summary>Posso falar com a loja antes de ir?</summary><p>Pode. O WhatsApp é o (17) 99200-5720 e a loja também está no Instagram, @gladbarretos.</p></details><details><summary>A loja tem moda feminina e masculina?</summary><p>Segundo as clientes, a loja atende o público feminino e o masculino, com peças inclusivas.</p></details></div></section>
+<section class="sec onde"><div class="w"><div class="on">
+ <div><h2>Horário</h2><ul><li><span>Segunda a sexta</span><b>09:00 – 18:00</b></li><li><span>Sábado</span><b>09:00 – 14:00</b></li><li><span>Domingo</span><b>Fechado</b></li></ul></div>
+ <div><h2>Onde fica</h2><address>Av. 25, 853<br>Centro, Barretos-SP<br>CEP 14780-330</address><p style="margin-bottom:22px"><a class="l" href="https://maps.google.com/?cid=15685521770705075036" target="_blank" rel="noopener">Abrir no Google Maps</a> · <a class="l" href="https://www.instagram.com/gladbarretos/" target="_blank" rel="noopener">@gladbarretos</a></p><a data-btn class="btn" href="https://wa.me/5517992005720?text=Oi%2C%20GLAD%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+</div></div></section>
+<footer>GLAD · Av. 25, 853, Centro, Barretos-SP</footer>
+<a data-btn class="btn fixo" id="fixo" href="https://wa.me/5517992005720?text=Oi%2C%20GLAD%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script src="kit.js" defer></script>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();</script>
+</body></html>
